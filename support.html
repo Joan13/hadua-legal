@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Centre d'assistance Hadua. Retrouvez des réponses à vos questions et contactez notre équipe.">
+    <meta name="theme-color" content="#780006">
+    <title>Centre d'assistance | Hadua</title>
+
+    <style>
+        :root {
+            --primary: #780006;
+            --primary-dark: #580004;
+            --background: #f8f8f8;
+            --surface: #ffffff;
+            --text: #202020;
+            --muted: #717171;
+            --border: #e9e9e9;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
+                Roboto, Helvetica, Arial, sans-serif;
+            background: var(--background);
+            color: var(--text);
+            line-height: 1.65;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        .container {
+            width: min(100% - 40px, 960px);
+            margin: auto;
+        }
+
+        header {
+            background: var(--surface);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .header-content {
+            height: 76px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 27px;
+            font-weight: 800;
+            color: var(--primary);
+            letter-spacing: -1.5px;
+        }
+
+        .language-switch {
+            display: flex;
+            gap: 5px;
+            padding: 4px;
+            background: #f1f1f1;
+            border-radius: 10px;
+        }
+
+        .language-switch button {
+            border: 0;
+            background: transparent;
+            padding: 8px 13px;
+            border-radius: 7px;
+            font-weight: 600;
+            cursor: pointer;
+            color: var(--muted);
+        }
+
+        .language-switch button.active {
+            background: white;
+            color: var(--primary);
+            box-shadow: 0 1px 4px #00000012;
+        }
+
+        .hero {
+            background: var(--primary);
+            color: white;
+            padding: 76px 20px 82px;
+            text-align: center;
+        }
+
+        .hero .eyebrow {
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 12px;
+            font-weight: 700;
+            opacity: .8;
+            margin-bottom: 15px;
+        }
+
+        .hero h1 {
+            font-size: clamp(32px, 5vw, 48px);
+            line-height: 1.15;
+            letter-spacing: -1.5px;
+            margin-bottom: 17px;
+        }
+
+        .hero p {
+            max-width: 600px;
+            margin: auto;
+            opacity: .9;
+            font-size: 17px;
+        }
+
+        main {
+            padding: 55px 0 75px;
+        }
+
+        .section-heading {
+            text-align: center;
+            margin-bottom: 32px;
+        }
+
+        .section-heading h2 {
+            font-size: 27px;
+            letter-spacing: -.7px;
+            margin-bottom: 8px;
+        }
+
+        .section-heading p {
+            color: var(--muted);
+        }
+
+        .faq-list {
+            display: grid;
+            gap: 12px;
+        }
+
+        details {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 19px 22px;
+        }
+
+        details[open] {
+            border-color: #e3c5c7;
+        }
+
+        summary {
+            cursor: pointer;
+            font-weight: 650;
+            list-style: none;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 15px;
+        }
+
+        summary::-webkit-details-marker {
+            display: none;
+        }
+
+        summary::after {
+            content: "+";
+            color: var(--primary);
+            font-size: 23px;
+            font-weight: 400;
+        }
+
+        details[open] summary::after {
+            content: "−";
+        }
+
+        .answer {
+            padding-top: 13px;
+            color: var(--muted);
+            font-size: 15px;
+        }
+
+        .support-section {
+            margin-top: 65px;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 18px;
+            padding: 38px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 35px;
+            align-items: center;
+        }
+
+        .support-section h2 {
+            font-size: 27px;
+            margin-bottom: 12px;
+        }
+
+        .support-section p {
+            color: var(--muted);
+        }
+
+        .contact-card {
+            background: #faf5f5;
+            border-radius: 13px;
+            padding: 23px;
+        }
+
+        .contact-item {
+            display: flex;
+            gap: 13px;
+            align-items: flex-start;
+            margin-bottom: 18px;
+        }
+
+        .contact-icon {
+            width: 38px;
+            height: 38px;
+            background: #f0dfe0;
+            color: var(--primary);
+            border-radius: 10px;
+            display: grid;
+            place-items: center;
+            flex-shrink: 0;
+            font-size: 17px;
+        }
+
+        .contact-label {
+            font-size: 12px;
+            color: var(--muted);
+            display: block;
+            margin-bottom: 2px;
+        }
+
+        .contact-value {
+            font-weight: 650;
+            overflow-wrap: anywhere;
+        }
+
+        .contact-button {
+            display: block;
+            background: var(--primary);
+            color: white;
+            text-align: center;
+            padding: 13px 18px;
+            border-radius: 9px;
+            font-weight: 650;
+            transition: background .2s;
+        }
+
+        .contact-button:hover {
+            background: var(--primary-dark);
+        }
+
+        .legal {
+            text-align: center;
+            margin-top: 48px;
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        .legal a {
+            color: var(--primary);
+            font-weight: 600;
+            margin: 0 8px;
+        }
+
+        footer {
+            border-top: 1px solid var(--border);
+            padding: 25px 0;
+            text-align: center;
+            color: var(--muted);
+            font-size: 13px;
+            background: white;
+        }
+
+        [hidden] {
+            display: none !important;
+        }
+
+        @media (max-width: 650px) {
+            .container {
+                width: min(100% - 30px, 960px);
+            }
+
+            .hero {
+                padding: 58px 15px 65px;
+            }
+
+            .support-section {
+                grid-template-columns: 1fr;
+                padding: 25px 20px;
+                gap: 22px;
+            }
+
+            main {
+                padding-top: 40px;
+            }
+
+            .header-content {
+                height: 68px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="container header-content">
+            <a href="/" class="logo">Hadua.</a>
+
+            <div class="language-switch" aria-label="Language">
+                <button class="active" data-lang="fr" type="button">FR</button>
+                <button data-lang="en" type="button">EN</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- FRENCH -->
+    <div id="content-fr" lang="fr">
+
+        <section class="hero">
+            <div class="container">
+                <div class="eyebrow">Centre d'assistance Hadua</div>
+                <h1>Comment pouvons-nous vous aider ?</h1>
+                <p>
+                    Retrouvez les réponses aux questions les plus fréquentes
+                    ou contactez notre équipe. Nous sommes là pour vous accompagner.
+                </p>
+            </div>
+        </section>
+
+        <main class="container">
+            <section>
+                <div class="section-heading">
+                    <h2>Questions fréquentes</h2>
+                    <p>Quelques réponses pour vous aider à utiliser Hadua.</p>
+                </div>
+
+                <div class="faq-list">
+
+                    <details>
+                        <summary>Comment accéder à Hadua ?</summary>
+                        <div class="answer">
+                            L'accès à Hadua est généralement fourni par l'administrateur
+                            ou le responsable de votre organisation. Utilisez les
+                            identifiants qui vous ont été communiqués pour vous connecter.
+                            Si vous n'avez pas encore reçu vos informations d'accès,
+                            contactez votre administrateur.
+                        </div>
+                    </details>
+
+                    <details>
+                        <summary>Comment émettre un billet de passager ?</summary>
+                        <div class="answer">
+                            Connectez-vous avec votre accès vendeur, ouvrez la section
+                            de billetterie, renseignez les informations du passager,
+                            sélectionnez la classe et le tarif, puis validez l'opération.
+                            Un billet avec un numéro unique et un QR code est généré.
+                        </div>
+                    </details>
+
+                    <details>
+                        <summary>Comment enregistrer des marchandises ?</summary>
+                        <div class="answer">
+                            Hadua permet d'enregistrer les marchandises accompagnant
+                            un passager ainsi que les envois indépendants. Renseignez
+                            les informations demandées, notamment la nature des biens,
+                            la quantité et les informations relatives à l'expéditeur
+                            et au destinataire lorsque cela est nécessaire.
+                        </div>
+                    </details>
+
+                    <details>
+                        <summary>Puis-je utiliser Hadua sans connexion Internet ?</summary>
+                        <div class="answer">
+                            Hadua prend en charge certaines opérations hors ligne.
+                            Vous pouvez continuer à travailler lorsque la connexion
+                            Internet est indisponible. Les données en attente de
+                            synchronisation sont transmises lorsque la connexion
+                            est rétablie, selon les fonctionnalités disponibles.
+                        </div>
+                    </details>
+
+                    <details>
+                        <summary>Comment vérifier un billet avec son QR code ?</summary>
+                        <div class="answer">
+                            Le QR code permet de retrouver les informations du billet
+                            et d'effectuer sa vérification à l'aide des fonctionnalités
+                            prévues dans l'application. Assurez-vous que votre appareil
+                            dispose des données nécessaires à la vérification.
+                        </div>
+                    </details>
+
+                    <details>
+                        <summary>Que faire si mon billet est incorrect ou perdu ?</summary>
+                        <div class="answer">
+                            Contactez le vendeur ou le responsable de votre organisation.
+                            Si vous disposez du numéro de billet, communiquez-le afin
+                            de faciliter les recherches. Ne partagez pas vos codes
+                            d'accès personnels.
+                        </div>
+                    </details>
+
+                    <details>
+                        <summary>Que faire en cas de problème de synchronisation ?</summary>
+                        <div class="answer">
+                            Vérifiez votre connexion Internet et laissez l'application
+                            ouverte quelques instants afin de permettre la synchronisation.
+                            Si le problème persiste, contactez notre équipe en décrivant
+                            le problème et en précisant le modèle de votre appareil.
+                        </div>
+                    </details>
+
+                    <details>
+                        <summary>Comment signaler un problème technique ?</summary>
+                        <div class="answer">
+                            Envoyez-nous un e-mail en décrivant le problème rencontré.
+                            Si possible, indiquez les étapes qui ont conduit au problème,
+                            la version de l'application et le modèle de votre appareil.
+                            Évitez d'inclure des informations personnelles sensibles.
+                        </div>
+                    </details>
+
+                </div>
+            </section>
+
+            <section class="support-section">
+                <div>
+                    <h2>Vous avez encore besoin d'aide ?</h2>
+                    <p>
+                        Notre équipe est disponible pour répondre à vos questions,
+                        recevoir vos commentaires et vous accompagner en cas de
+                        difficulté lors de l'utilisation de Hadua.
+                    </p>
+                </div>
+
+                <div class="contact-card">
+                    <div class="contact-item">
+                        <div class="contact-icon">✉</div>
+                        <div>
+                            <span class="contact-label">Adresse e-mail</span>
+                            <a class="contact-value" href="mailto:contact.hadua@gmail.com">
+                                contact.hadua@gmail.com
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">⌖</div>
+                        <div>
+                            <span class="contact-label">Adresse</span>
+                            <div class="contact-value">Ave. Evariste Baganda N14</div>
+                        </div>
+                    </div>
+
+                    <a class="contact-button" href="mailto:contact.hadua@gmail.com">
+                        Contacter l'assistance
+                    </a>
+                </div>
+            </section>
+
+            <div class="legal">
+                <a href="/legal#terms">Conditions d'utilisation</a>
+                <span>·</span>
+                <a href="/legal#privacy">Politique de confidentialité</a>
+            </div>
+        </main>
+    </div>
+
+    <!-- ENGLISH -->
+    <div id="content-en" lang="en" hidden>
+
+        <section class="hero">
+            <div class="container">
+                <div class="eyebrow">Hadua Support Center</div>
+                <h1>How can we help you?</h1>
+                <p>
+                    Find answers to frequently asked questions or get in touch
+                    with our team. We are here to help.
+                </p>
+            </div>
+        </section>
+
+        <main class="container">
+            <section>
+                <div class="section-heading">
+                    <h2>Frequently Asked Questions</h2>
+                    <p>Helpful answers to help you use Hadua.</p>
+                </div>
+
+                <div class="faq-list">
+
+                    <details>
+                        <summary>How do I access Hadua?</summary>
+                        <div class="answer">
+                            Access to Hadua is generally provided by your organization's
+                            administrator or manager. Use the credentials you received
+                            to sign in. If you have not received your access information,
+                            please contact your administrator.
+                        </div>
+                    </details>
+
+                    <details>
+                        <summary>How do I issue a passenger ticket?</summary>
+                        <div class="answer">
+                            Sign in using your seller credentials, open the ticketing
+                            section, enter the passenger's information, select the class
+                            and fare, and confirm the operation. A ticket with a unique
+                            number and QR code will be generated.
+                        </div>
+                    </details>
+
+                    <details>
+                        <summary>How do I register cargo?</summary>
+                        <div class="answer">
+                            Hadua allows you to register goods accompanying passengers
+                            as well as independent shipments. Enter the required
+                            information, including the type of goods, quantity, and
+                            sender and recipient details where applicable.
+                        </div>
+                    </details>
+
+                    <details>
+                        <summary>Can I use Hadua without an Internet connection?</summary>
+                        <div class="answer">
+                            Hadua supports certain offline operations. You can continue
+                            working when an Internet connection is unavailable.
+                            Pending data is synchronized when connectivity is restored,
+                            depending on the features available.
+                        </div>
+                    </details>
+
+                    <details>
+                        <summary>How do I verify a ticket using its QR code?</summary>
+                        <div class="answer">
+                            The QR code allows you to retrieve ticket information and
+                            verify it using the features provided in the application.
+                            Make sure your device has the data required for verification.
+                        </div>
+                    </details>
+
+                    <details>
+                        <summary>What should I do if my ticket is incorrect or lost?</summary>
+                        <div class="answer">
+                            Contact the seller or your organization's manager.
+                            If you have the ticket number, provide it to help locate
+                            the relevant record. Do not share your personal access codes.
+                        </div>
+                    </details>
+
+                    <details>
+                        <summary>What should I do if synchronization fails?</summary>
+                        <div class="answer">
+                            Check your Internet connection and keep the application
+                            open for a few moments to allow synchronization.
+                            If the issue persists, contact our team and describe
+                            the problem, including your device model.
+                        </div>
+                    </details>
+
+                    <details>
+                        <summary>How can I report a technical issue?</summary>
+                        <div class="answer">
+                            Send us an email describing the issue you encountered.
+                            If possible, include the steps that led to the problem,
+                            the application version, and your device model.
+                            Avoid including sensitive personal information.
+                        </div>
+                    </details>
+
+                </div>
+            </section>
+
+            <section class="support-section">
+                <div>
+                    <h2>Still need help?</h2>
+                    <p>
+                        Our team is available to answer your questions,
+                        receive your feedback, and assist you if you experience
+                        difficulties while using Hadua.
+                    </p>
+                </div>
+
+                <div class="contact-card">
+                    <div class="contact-item">
+                        <div class="contact-icon">✉</div>
+                        <div>
+                            <span class="contact-label">Email address</span>
+                            <a class="contact-value" href="mailto:contact.hadua@gmail.com">
+                                contact.hadua@gmail.com
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">⌖</div>
+                        <div>
+                            <span class="contact-label">Address</span>
+                            <div class="contact-value">Ave. Evariste Baganda N14</div>
+                        </div>
+                    </div>
+
+                    <a class="contact-button" href="mailto:contact.hadua@gmail.com">
+                        Contact Support
+                    </a>
+                </div>
+            </section>
+
+            <div class="legal">
+                <a href="/legal#terms">Terms of Use</a>
+                <span>·</span>
+                <a href="/legal#privacy">Privacy Policy</a>
+            </div>
+        </main>
+    </div>
+
+    <footer>
+        <div class="container">
+            © 2026 Hadua Team. All rights reserved.
+        </div>
+    </footer>
+
+    <script>
+        const languageButtons = document.querySelectorAll("[data-lang]");
+
+        function setLanguage(language) {
+            document.getElementById("content-fr").hidden = language !== "fr";
+            document.getElementById("content-en").hidden = language !== "en";
+
+            languageButtons.forEach(button => {
+                button.classList.toggle(
+                    "active",
+                    button.dataset.lang === language
+                );
+            });
+
+            document.documentElement.lang = language;
+            document.title = language === "fr"
+                ? "Centre d'assistance | Hadua"
+                : "Support Center | Hadua";
+        }
+
+        languageButtons.forEach(button => {
+            button.addEventListener("click", () => {
+                setLanguage(button.dataset.lang);
+            });
+        });
+    </script>
+
+</body>
+
+</html>
