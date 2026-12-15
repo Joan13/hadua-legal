@@ -1,0 +1,1482 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#111827">
+
+<meta name="description" content="Conditions générales d'utilisation et politique de confidentialité de Hadua.">
+
+<title>Hadua — Conditions d'utilisation et Confidentialité</title>
+
+<style>
+:root {
+  --primary: #172554;
+  --accent: #2563eb;
+  --text: #1f2937;
+  --muted: #64748b;
+  --background: #f8fafc;
+  --border: #e2e8f0;
+  --white: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+  background: var(--background);
+  color: var(--text);
+  line-height: 1.75;
+}
+
+header {
+  background: var(--primary);
+  color: white;
+  padding: 55px 20px 40px;
+  text-align: center;
+}
+
+header .brand {
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  opacity: .75;
+  font-weight: 700;
+}
+
+header h1 {
+  font-size: clamp(25px, 5vw, 40px);
+  margin: 15px 0 8px;
+  line-height: 1.2;
+}
+
+header p {
+  color: #cbd5e1;
+  margin: 0;
+  font-size: 14px;
+}
+
+.container {
+  max-width: 900px;
+  margin: -20px auto 60px;
+  padding: 0 18px;
+}
+
+.navigation {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 12px;
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  box-shadow: 0 8px 25px rgba(15, 23, 42, .05);
+}
+
+.language-navigation {
+  position: sticky;
+  top: 10px;
+  z-index: 10;
+}
+
+.navigation button {
+  flex: 1;
+  min-width: 110px;
+  padding: 12px;
+  border: none;
+  border-radius: 9px;
+  background: transparent;
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: .2s ease;
+}
+
+.navigation button:hover {
+  background: #f1f5f9;
+}
+
+.navigation button.active {
+  background: var(--primary);
+  color: white;
+}
+
+.document-navigation {
+  margin-top: 22px;
+}
+
+.content {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  margin-top: 15px;
+  padding: clamp(22px, 5vw, 50px);
+}
+
+.content[hidden],
+.language-section[hidden] {
+  display: none;
+}
+
+.content h2 {
+  color: var(--primary);
+  font-size: 27px;
+  margin-top: 0;
+  line-height: 1.3;
+}
+
+.content h3 {
+  color: var(--primary);
+  font-size: 18px;
+  margin-top: 32px;
+  margin-bottom: 10px;
+}
+
+.content p,
+.content li {
+  font-size: 15px;
+  color: #475569;
+}
+
+.content ul {
+  padding-left: 22px;
+}
+
+.content li {
+  margin-bottom: 7px;
+}
+
+.updated {
+  font-size: 13px;
+  color: var(--muted);
+  margin-bottom: 28px;
+}
+
+.notice {
+  background: #eff6ff;
+  border-left: 4px solid var(--accent);
+  padding: 16px 18px;
+  border-radius: 5px;
+  margin: 20px 0;
+}
+
+.notice p {
+  margin: 0;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+footer {
+  text-align: center;
+  padding: 25px 15px 45px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+@media(max-width: 600px) {
+  header {
+    padding: 40px 18px 35px;
+  }
+
+  .language-navigation {
+    position: static;
+  }
+
+  .navigation button {
+    min-width: 40%;
+  }
+
+  .content {
+    padding: 23px 19px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="brand">HADUA</div>
+  <h1 id="pageTitle">Informations légales</h1>
+  <p id="pageSubtitle">
+    Conditions d'utilisation et politique de confidentialité
+  </p>
+</header>
+
+<main class="container">
+
+  <!-- LANGUAGE NAVIGATION -->
+
+  <nav class="navigation language-navigation"
+       aria-label="Language selection">
+
+    <button class="active" data-lang="fr">
+      Français
+    </button>
+
+    <button data-lang="en">
+      English
+    </button>
+
+  </nav>
+
+  <!-- ================================================= -->
+  <!-- FRANÇAIS -->
+  <!-- ================================================= -->
+
+  <div id="fr" class="language-section">
+
+    <nav class="navigation document-navigation"
+         aria-label="Documents en français">
+
+      <button class="active" data-doc="fr-terms">
+        Conditions d'utilisation
+      </button>
+
+      <button data-doc="fr-privacy">
+        Confidentialité
+      </button>
+
+    </nav>
+
+    <!-- CONDITIONS GENERALES FR -->
+
+    <section class="content" id="fr-terms">
+
+      <h2>Conditions générales d'utilisation</h2>
+
+      <p class="updated">
+        Dernière mise à jour : 15 décembre 2026
+      </p>
+
+      <p>
+        Bienvenue sur Hadua. Les présentes conditions générales
+        définissent les règles d'utilisation de notre application
+        de billetterie et de gestion des marchandises destinée
+        aux compagnies de transport maritime.
+      </p>
+
+      <p>
+        En utilisant l'application, vous reconnaissez avoir pris
+        connaissance des présentes conditions et vous acceptez
+        de les respecter.
+      </p>
+
+      <h3>1. Présentation du service</h3>
+
+      <p>
+        Hadua est une solution numérique permettant notamment :
+      </p>
+
+      <ul>
+        <li>L'émission et la gestion des billets passagers.</li>
+        <li>L'enregistrement des marchandises accompagnant les passagers.</li>
+        <li>La gestion des expéditions indépendantes.</li>
+        <li>La génération et la vérification des QR codes.</li>
+        <li>La gestion des vendeurs et des contrôleurs.</li>
+        <li>Le suivi des opérations et des transactions.</li>
+        <li>La synchronisation des données entre les appareils.</li>
+      </ul>
+
+      <h3>2. Accès à l'application</h3>
+
+      <p>
+        L'accès à l'application est réservé aux personnes autorisées
+        par une compagnie maritime ou une organisation cliente.
+      </p>
+
+      <p>
+        L'accès s'effectue au moyen d'un code ou d'identifiants
+        fournis par l'administrateur de la compagnie.
+        L'application ne propose pas nécessairement de création
+        autonome de compte par les utilisateurs.
+      </p>
+
+      <p>L'utilisateur s'engage à :</p>
+
+      <ul>
+        <li>Utiliser uniquement les accès qui lui ont été attribués.</li>
+        <li>Ne pas partager ses identifiants avec des personnes non autorisées.</li>
+        <li>Ne pas tenter d'accéder aux espaces d'autres compagnies.</li>
+        <li>Informer son administrateur en cas de perte ou de compromission de ses accès.</li>
+      </ul>
+
+      <h3>3. Responsabilités des compagnies</h3>
+
+      <p>
+        Chaque compagnie est responsable de la gestion de ses
+        utilisateurs, de la distribution des codes d'accès et
+        de l'attribution des rôles et permissions.
+      </p>
+
+      <p>
+        L'administrateur de la compagnie peut créer, modifier,
+        suspendre ou désactiver les accès des vendeurs et
+        des contrôleurs.
+      </p>
+
+      <p>
+        La désactivation d'un accès ne signifie pas automatiquement
+        la suppression des opérations précédemment enregistrées.
+      </p>
+
+      <h3>4. Billetterie et marchandises</h3>
+
+      <p>
+        Les informations enregistrées dans l'application doivent
+        être exactes et correspondre aux opérations réellement
+        effectuées.
+      </p>
+
+      <p>
+        Les vendeurs sont responsables de l'exactitude des données
+        qu'ils saisissent, notamment les informations des passagers,
+        les dates de voyage, les classes, les marchandises,
+        les quantités et les montants encaissés.
+      </p>
+
+      <p>
+        Chaque billet et chaque expédition peut être associé à
+        un identifiant unique et à un QR code destiné à faciliter
+        son identification et sa vérification.
+      </p>
+
+      <h3>5. Paiements et expéditions</h3>
+
+      <p>
+        Les montants enregistrés dans l'application représentent
+        les paiements déclarés ou enregistrés par les utilisateurs
+        autorisés, selon les procédures de la compagnie.
+      </p>
+
+      <p>
+        Pour les marchandises indépendantes, la compagnie est
+        responsable de la confirmation du paiement, de la prise
+        en charge de la marchandise et de sa remise au destinataire
+        autorisé.
+      </p>
+
+      <p>
+        Le destinataire doit respecter les procédures de vérification
+        d'identité et de retrait établies par la compagnie.
+      </p>
+
+      <h3>6. Fonctionnement hors ligne</h3>
+
+      <p>
+        L'application peut permettre l'enregistrement et la
+        consultation de certaines opérations sans connexion Internet.
+        Les données sont alors conservées localement sur l'appareil.
+      </p>
+
+      <p>
+        Lorsque la connexion est rétablie, les opérations en attente
+        sont transmises au serveur afin de synchroniser les données.
+      </p>
+
+      <div class="notice">
+        <p>
+          Une opération enregistrée hors ligne peut ne pas être
+          immédiatement visible sur les autres appareils.
+          Les utilisateurs doivent tenir compte de cette limitation
+          lors des contrôles et des validations.
+        </p>
+      </div>
+
+      <p>
+        La vérification hors ligne ne garantit pas nécessairement
+        qu'un billet n'a pas déjà été utilisé sur un autre appareil
+        qui n'a pas encore synchronisé ses données.
+      </p>
+
+      <h3>7. Utilisation interdite</h3>
+
+      <p>Il est interdit de :</p>
+
+      <ul>
+        <li>Falsifier des billets ou des reçus.</li>
+        <li>Modifier frauduleusement les informations enregistrées.</li>
+        <li>Utiliser l'application pour des activités illégales.</li>
+        <li>Contourner les mécanismes de sécurité.</li>
+        <li>Accéder sans autorisation aux données d'autres utilisateurs.</li>
+        <li>Perturber le fonctionnement du service.</li>
+      </ul>
+
+      <h3>8. Disponibilité du service</h3>
+
+      <p>
+        Nous mettons en œuvre des efforts raisonnables pour assurer
+        la disponibilité et la sécurité de l'application.
+        Toutefois, aucune disponibilité permanente ne peut être
+        garantie.
+      </p>
+
+      <p>
+        Des interruptions peuvent survenir en raison de travaux
+        de maintenance, de problèmes techniques, de défaillances
+        réseau ou d'événements indépendants de notre volonté.
+      </p>
+
+      <h3>9. Propriété intellectuelle</h3>
+
+      <p>
+        L'application Hadua, son interface, son code source,
+        son identité visuelle et ses éléments graphiques sont
+        protégés par les dispositions applicables en matière
+        de propriété intellectuelle.
+      </p>
+
+      <p>
+        Toute reproduction, distribution ou exploitation non
+        autorisée est interdite.
+      </p>
+
+      <h3>10. Protection des données personnelles</h3>
+
+      <p>
+        Le traitement des informations personnelles est décrit
+        dans notre politique de confidentialité, qui fait partie
+        intégrante de ces conditions.
+      </p>
+
+      <h3>11. Suspension et résiliation des accès</h3>
+
+      <p>
+        Une compagnie peut suspendre ou désactiver les accès
+        d'un utilisateur à tout moment, notamment en cas de
+        changement de fonction, de départ ou de comportement
+        contraire aux présentes conditions.
+      </p>
+
+      <p>
+        La suspension d'un accès ne supprime pas automatiquement
+        les données historiques associées aux opérations effectuées.
+      </p>
+
+      <h3>12. Modification des conditions</h3>
+
+      <p>
+        Les présentes conditions peuvent être modifiées afin de
+        tenir compte des évolutions du service, des exigences
+        réglementaires ou des améliorations techniques.
+      </p>
+
+      <h3>13. Contact</h3>
+
+      <p>
+        Pour toute question concernant ces conditions, contactez-nous :
+      </p>
+
+      <p>
+        <strong>Hadua Team</strong><br>
+        Email :
+        <a href="mailto:contact.hadua@gmail.com">
+          contact.hadua@gmail.com
+        </a><br>
+        Adresse : Ave. Evariste Baganda N14
+      </p>
+
+    </section>
+
+    <!-- POLITIQUE DE CONFIDENTIALITE FR -->
+
+    <section class="content" id="fr-privacy" hidden>
+
+      <h2>Politique de confidentialité</h2>
+
+      <p class="updated">
+        Dernière mise à jour : 15 décembre 2026
+      </p>
+
+      <p>
+        La présente politique explique comment Hadua Team collecte,
+        utilise, conserve et protège les données personnelles
+        dans le cadre de l'utilisation de Hadua.
+      </p>
+
+      <p>
+        Nous accordons une importance particulière à la protection
+        des informations des passagers, des expéditeurs,
+        des destinataires et des utilisateurs professionnels.
+      </p>
+
+      <h3>1. Responsable du traitement</h3>
+
+      <p>
+        Le responsable de l'application et de son exploitation est :
+      </p>
+
+      <p>
+        <strong>Hadua Team</strong><br>
+        Adresse : Ave. Evariste Baganda N14<br>
+        Email :
+        <a href="mailto:contact.hadua@gmail.com">
+          contact.hadua@gmail.com
+        </a>
+      </p>
+
+      <p>
+        Selon l'organisation du service, la compagnie maritime
+        cliente peut également être responsable des traitements
+        qu'elle détermine concernant ses passagers, ses employés
+        et ses opérations.
+      </p>
+
+      <h3>2. Données collectées</h3>
+
+      <p>
+        Selon les fonctionnalités utilisées, nous pouvons traiter :
+      </p>
+
+      <p><strong>A. Données des passagers</strong></p>
+
+      <ul>
+        <li>Prénom et nom.</li>
+        <li>Informations relatives au voyage.</li>
+        <li>Date, heure et classe du voyage.</li>
+        <li>Informations relatives aux marchandises accompagnantes.</li>
+        <li>Numéro et QR code du billet.</li>
+      </ul>
+
+      <p><strong>B. Données des expéditions</strong></p>
+
+      <ul>
+        <li>Nom et prénom de l'expéditeur.</li>
+        <li>Coordonnées de l'expéditeur.</li>
+        <li>Nom et prénom du destinataire.</li>
+        <li>Coordonnées du destinataire.</li>
+        <li>Type et quantité de marchandises.</li>
+        <li>Montant enregistré et statut du paiement.</li>
+        <li>Informations relatives au retrait.</li>
+      </ul>
+
+      <p><strong>C. Données des utilisateurs professionnels</strong></p>
+
+      <ul>
+        <li>Identifiant ou code d'accès.</li>
+        <li>Rôle et permissions.</li>
+        <li>Identifiant de la compagnie.</li>
+        <li>Historique des opérations réalisées.</li>
+        <li>Informations relatives aux connexions et à la synchronisation.</li>
+      </ul>
+
+      <p><strong>D. Données techniques</strong></p>
+
+      <ul>
+        <li>Identifiant technique de l'appareil.</li>
+        <li>Informations relatives à la version de l'application.</li>
+        <li>Journaux techniques et erreurs.</li>
+        <li>Dates de création et de synchronisation des opérations.</li>
+      </ul>
+
+      <h3>3. Finalités du traitement</h3>
+
+      <p>Les données sont utilisées pour :</p>
+
+      <ul>
+        <li>Émettre et vérifier les billets passagers.</li>
+        <li>Enregistrer et suivre les expéditions.</li>
+        <li>Identifier les expéditeurs et les destinataires.</li>
+        <li>Vérifier les paiements et les opérations commerciales.</li>
+        <li>Gérer les utilisateurs et les accès professionnels.</li>
+        <li>Assurer le fonctionnement hors ligne.</li>
+        <li>Synchroniser les informations entre les appareils.</li>
+        <li>Prévenir les fraudes et les utilisations abusives.</li>
+        <li>Assurer la sécurité et la maintenance du service.</li>
+        <li>Respecter les obligations légales applicables.</li>
+      </ul>
+
+      <h3>4. Accès par code professionnel</h3>
+
+      <p>
+        Hadua utilise un système d'accès attribué par
+        l'administrateur d'une compagnie ou d'une organisation.
+      </p>
+
+      <p>
+        Les utilisateurs ne sont pas nécessairement amenés
+        à créer eux-mêmes un compte personnel.
+        Les codes d'accès sont générés et distribués par
+        les administrateurs autorisés.
+      </p>
+
+      <p>
+        Les administrateurs peuvent modifier ou révoquer
+        les autorisations d'accès.
+      </p>
+
+      <h3>5. Fonctionnement hors ligne et stockage local</h3>
+
+      <p>
+        Pour assurer la continuité des opérations, Hadua peut
+        enregistrer certaines informations directement
+        sur l'appareil utilisé.
+      </p>
+
+      <p>
+        Ces informations peuvent inclure les billets, les reçus,
+        les expéditions, les identifiants techniques et les données
+        nécessaires à la vérification des QR codes.
+      </p>
+
+      <p>
+        Lorsque la connexion Internet est disponible, les données
+        en attente peuvent être transmises aux serveurs afin
+        d'assurer la synchronisation.
+      </p>
+
+      <p>
+        Les informations conservées localement peuvent rester
+        présentes sur l'appareil après une déconnexion ou une
+        désactivation de l'accès. Les procédures de déconnexion,
+        d'effacement local et de synchronisation doivent être
+        utilisées pour éviter toute perte de données.
+      </p>
+
+      <h3>6. Partage des données</h3>
+
+      <p>
+        Les informations peuvent être accessibles aux personnes
+        autorisées de la compagnie concernée, selon leurs rôles
+        et permissions.
+      </p>
+
+      <p>
+        Certaines données peuvent également être traitées par
+        des prestataires techniques nécessaires à l'hébergement,
+        au stockage, à la maintenance et au fonctionnement
+        de l'application.
+      </p>
+
+      <p>
+        Les données ne sont pas vendues à des tiers à des fins
+        commerciales ou publicitaires.
+      </p>
+
+      <p>
+        Les informations peuvent être communiquées lorsque
+        la loi l'exige ou lorsqu'une autorité compétente
+        présente une demande légalement valable.
+      </p>
+
+      <h3>7. Conservation des données</h3>
+
+      <p>
+        Les données sont conservées pendant la durée nécessaire
+        aux finalités pour lesquelles elles ont été collectées,
+        conformément aux obligations légales et aux besoins
+        opérationnels des compagnies concernées.
+      </p>
+
+      <p>
+        Les billets, les expéditions, les paiements et les historiques
+        peuvent être conservés pendant une période appropriée
+        afin de permettre la traçabilité, les vérifications,
+        les audits et le respect des obligations comptables
+        ou réglementaires.
+      </p>
+
+      <p>
+        La désactivation d'un code d'accès ne provoque pas
+        automatiquement l'effacement des opérations réalisées
+        par son utilisateur.
+      </p>
+
+      <h3>8. Sécurité</h3>
+
+      <p>
+        Nous mettons en œuvre des mesures techniques et
+        organisationnelles raisonnables pour protéger les données
+        contre les accès non autorisés, la perte, la modification
+        ou la divulgation.
+      </p>
+
+      <p>
+        Ces mesures peuvent comprendre le contrôle des accès,
+        la protection des communications, la sécurisation
+        des données stockées et la surveillance des opérations.
+      </p>
+
+      <p>
+        Aucun système informatique ne peut cependant garantir
+        une sécurité absolue.
+      </p>
+
+      <h3>9. Droits des personnes concernées</h3>
+
+      <p>
+        Selon la législation applicable, les personnes concernées
+        peuvent disposer des droits suivants :
+      </p>
+
+      <ul>
+        <li>Demander l'accès à leurs données personnelles.</li>
+        <li>Demander la rectification des informations inexactes.</li>
+        <li>Demander l'effacement des données lorsque cela est légalement possible.</li>
+        <li>Demander la limitation de certains traitements.</li>
+        <li>S'opposer à certains traitements lorsque la loi le permet.</li>
+        <li>Demander des informations sur l'utilisation de leurs données.</li>
+      </ul>
+
+      <h3>10. Suppression des données et révocation des accès</h3>
+
+      <p>
+        L'accès à Hadua étant attribué par une compagnie,
+        les utilisateurs ne disposent pas nécessairement
+        d'une fonctionnalité de création ou de suppression
+        autonome de compte.
+      </p>
+
+      <p>
+        Pour désactiver ou révoquer un code d'accès professionnel,
+        l'utilisateur doit contacter l'administrateur de sa compagnie.
+      </p>
+
+      <p>
+        Pour demander l'accès, la rectification ou la suppression
+        de données personnelles, la personne concernée peut
+        contacter notre équipe à l'adresse suivante :
+      </p>
+
+      <div class="notice">
+        <p>
+          <strong>Demande relative aux données personnelles</strong><br><br>
+          Email :
+          <a href="mailto:contact.hadua@gmail.com">
+            contact.hadua@gmail.com
+          </a><br><br>
+          Veuillez préciser votre demande et fournir les informations
+          nécessaires pour permettre de vous identifier et de
+          retrouver les données concernées.
+        </p>
+      </div>
+
+      <p>
+        Certaines données peuvent devoir être conservées pour
+        satisfaire aux obligations légales, comptables,
+        réglementaires, contractuelles ou pour la défense
+        de droits en justice.
+      </p>
+
+      <p>
+        Dans ce cas, les données concernées ne seront pas
+        supprimées avant l'expiration de la période de conservation
+        applicable.
+      </p>
+
+      <h3>11. Protection des mineurs</h3>
+
+      <p>
+        Hadua est destinée à un usage professionnel
+        et opérationnel par des compagnies maritimes et leurs
+        collaborateurs. Elle n'est pas conçue comme un service
+        destiné spécifiquement aux enfants.
+      </p>
+
+      <h3>12. Modifications de la politique</h3>
+
+      <p>
+        Cette politique peut être mise à jour pour tenir compte
+        des évolutions de l'application, de ses fonctionnalités
+        ou des exigences légales.
+      </p>
+
+      <p>
+        La date de dernière mise à jour sera indiquée en haut
+        de cette page.
+      </p>
+
+      <h3>13. Contact</h3>
+
+      <p>
+        Pour toute question relative à la confidentialité
+        et à la protection des données :
+      </p>
+
+      <p>
+        <strong>Hadua Team</strong><br>
+        Email :
+        <a href="mailto:contact.hadua@gmail.com">
+          contact.hadua@gmail.com
+        </a><br>
+        Adresse : Ave. Evariste Baganda N14
+      </p>
+
+    </section>
+
+  </div>
+
+  <!-- ================================================= -->
+  <!-- ENGLISH -->
+  <!-- ================================================= -->
+
+  <div id="en" class="language-section" hidden>
+
+    <nav class="navigation document-navigation"
+         aria-label="English documents">
+
+      <button class="active" data-doc="en-terms">
+        Terms of Use
+      </button>
+
+      <button data-doc="en-privacy">
+        Privacy Policy
+      </button>
+
+    </nav>
+
+    <!-- TERMS EN -->
+
+    <section class="content" id="en-terms">
+
+      <h2>Terms and Conditions of Use</h2>
+
+      <p class="updated">
+        Last updated: December 15, 2026
+      </p>
+
+      <p>
+        Welcome to Hadua. These Terms and Conditions govern
+        the use of our maritime ticketing and cargo management
+        application.
+      </p>
+
+      <p>
+        By using the application, you acknowledge that you have
+        read and agree to comply with these terms.
+      </p>
+
+      <h3>1. About the Service</h3>
+
+      <p>
+        Hadua is a digital solution designed to help maritime
+        transport companies manage their operations, including:
+      </p>
+
+      <ul>
+        <li>Passenger ticket issuance and management.</li>
+        <li>Passenger-accompanied goods registration.</li>
+        <li>Independent cargo shipment management.</li>
+        <li>QR code generation and verification.</li>
+        <li>Seller and inspector management.</li>
+        <li>Transaction tracking and operational records.</li>
+        <li>Data synchronization across devices.</li>
+      </ul>
+
+      <h3>2. Access to the Application</h3>
+
+      <p>
+        Access is restricted to individuals authorized by
+        a maritime transport company or customer organization.
+      </p>
+
+      <p>
+        Users access the application through an access code
+        or credentials provided by their organization's
+        administrator. The application does not necessarily
+        provide independent user registration.
+      </p>
+
+      <p>Users agree to:</p>
+
+      <ul>
+        <li>Use only the access credentials assigned to them.</li>
+        <li>Keep their credentials confidential.</li>
+        <li>Not attempt to access another organization's workspace.</li>
+        <li>Notify their administrator if their credentials are lost or compromised.</li>
+      </ul>
+
+      <h3>3. Organization Responsibilities</h3>
+
+      <p>
+        Each organization is responsible for managing its users,
+        distributing access codes and assigning roles and
+        permissions.
+      </p>
+
+      <p>
+        Authorized administrators may create, modify, suspend
+        or deactivate seller and inspector access.
+      </p>
+
+      <p>
+        Deactivating a user's access does not automatically
+        delete previously recorded transactions.
+      </p>
+
+      <h3>4. Ticketing and Cargo Management</h3>
+
+      <p>
+        Information entered into the application must be accurate
+        and reflect the actual operations performed.
+      </p>
+
+      <p>
+        Sellers are responsible for the accuracy of the information
+        they enter, including passenger details, travel dates,
+        classes, goods, quantities and recorded payments.
+      </p>
+
+      <p>
+        Each ticket and shipment may have a unique identifier
+        and QR code to facilitate identification and verification.
+      </p>
+
+      <h3>5. Payments and Shipments</h3>
+
+      <p>
+        Amounts recorded in the application represent payments
+        declared or recorded by authorized users in accordance
+        with the organization's procedures.
+      </p>
+
+      <p>
+        For independent shipments, the maritime company is
+        responsible for confirming payment, receiving the goods
+        and releasing them to the authorized recipient.
+      </p>
+
+      <p>
+        Recipients must comply with the organization's identity
+        verification and collection procedures.
+      </p>
+
+      <h3>6. Offline Functionality</h3>
+
+      <p>
+        The application may allow certain operations to be
+        recorded and accessed without an Internet connection.
+        Such data is stored locally on the device.
+      </p>
+
+      <p>
+        When connectivity is restored, pending operations
+        are transmitted to the server for synchronization.
+      </p>
+
+      <div class="notice">
+        <p>
+          Operations recorded offline may not immediately be
+          visible on other devices. Users must take this limitation
+          into account when performing checks and validations.
+        </p>
+      </div>
+
+      <p>
+        Offline verification does not necessarily guarantee
+        that a ticket has not already been used on another
+        device that has not yet synchronized its data.
+      </p>
+
+      <h3>7. Prohibited Activities</h3>
+
+      <p>Users must not:</p>
+
+      <ul>
+        <li>Forge tickets or receipts.</li>
+        <li>Fraudulently modify recorded information.</li>
+        <li>Use the application for unlawful activities.</li>
+        <li>Bypass security mechanisms.</li>
+        <li>Access other users' data without authorization.</li>
+        <li>Disrupt or interfere with the service.</li>
+      </ul>
+
+      <h3>8. Service Availability</h3>
+
+      <p>
+        We make reasonable efforts to maintain the availability
+        and security of the application. However, uninterrupted
+        availability cannot be guaranteed.
+      </p>
+
+      <p>
+        Interruptions may occur due to maintenance, technical
+        issues, network failures or circumstances beyond
+        our reasonable control.
+      </p>
+
+      <h3>9. Intellectual Property</h3>
+
+      <p>
+        The Hadua application, its interface, source code,
+        branding and graphic elements are protected by applicable
+        intellectual property laws.
+      </p>
+
+      <p>
+        Unauthorized reproduction, distribution or exploitation
+        is prohibited.
+      </p>
+
+      <h3>10. Personal Data</h3>
+
+      <p>
+        The collection and processing of personal information
+        are described in our Privacy Policy, which forms
+        an integral part of these terms.
+      </p>
+
+      <h3>11. Suspension and Termination of Access</h3>
+
+      <p>
+        An organization may suspend or deactivate a user's access
+        at any time, including when the user's role changes,
+        employment ends or these terms are violated.
+      </p>
+
+      <p>
+        Suspending access does not automatically erase historical
+        records associated with previously performed operations.
+      </p>
+
+      <h3>12. Changes to These Terms</h3>
+
+      <p>
+        We may update these terms to reflect changes to the
+        service, regulatory requirements or technical improvements.
+      </p>
+
+      <h3>13. Contact</h3>
+
+      <p>
+        For questions about these Terms of Use, contact:
+      </p>
+
+      <p>
+        <strong>Hadua Team</strong><br>
+        Email:
+        <a href="mailto:contact.hadua@gmail.com">
+          contact.hadua@gmail.com
+        </a><br>
+        Address: Ave. Evariste Baganda N14
+      </p>
+
+    </section>
+
+    <!-- PRIVACY POLICY EN -->
+
+    <section class="content" id="en-privacy" hidden>
+
+      <h2>Privacy Policy</h2>
+
+      <p class="updated">
+        Last updated: December 15, 2026
+      </p>
+
+      <p>
+        This Privacy Policy explains how Hadua Team collects,
+        uses, stores and protects personal information when
+        you use Hadua.
+      </p>
+
+      <p>
+        We take the protection of passenger, sender, recipient
+        and professional user information seriously.
+      </p>
+
+      <h3>1. Data Controller</h3>
+
+      <p>
+        The application is operated by:
+      </p>
+
+      <p>
+        <strong>Hadua Team</strong><br>
+        Address: Ave. Evariste Baganda N14<br>
+        Email:
+        <a href="mailto:contact.hadua@gmail.com">
+          contact.hadua@gmail.com
+        </a>
+      </p>
+
+      <p>
+        Depending on the service arrangement, the maritime
+        transport company may also act as a data controller
+        for the personal information it processes concerning
+        its passengers, employees and business operations.
+      </p>
+
+      <h3>2. Information We Collect</h3>
+
+      <p>
+        Depending on the features used, we may process
+        the following information:
+      </p>
+
+      <p><strong>A. Passenger Information</strong></p>
+
+      <ul>
+        <li>First and last names.</li>
+        <li>Travel information.</li>
+        <li>Travel dates, times and ticket classes.</li>
+        <li>Information about accompanying goods.</li>
+        <li>Ticket identifiers and QR codes.</li>
+      </ul>
+
+      <p><strong>B. Shipment Information</strong></p>
+
+      <ul>
+        <li>Sender's name and contact details.</li>
+        <li>Recipient's name and contact details.</li>
+        <li>Type and quantity of goods.</li>
+        <li>Recorded payment amounts and payment status.</li>
+        <li>Collection and delivery information.</li>
+      </ul>
+
+      <p><strong>C. Professional User Information</strong></p>
+
+      <ul>
+        <li>User access codes or identifiers.</li>
+        <li>Roles and permissions.</li>
+        <li>Organization identifiers.</li>
+        <li>Records of performed operations.</li>
+        <li>Connection and synchronization information.</li>
+      </ul>
+
+      <p><strong>D. Technical Information</strong></p>
+
+      <ul>
+        <li>Technical device identifiers.</li>
+        <li>Application version information.</li>
+        <li>Technical logs and error reports.</li>
+        <li>Operation creation and synchronization dates.</li>
+      </ul>
+
+      <h3>3. How We Use Information</h3>
+
+      <p>Information is used to:</p>
+
+      <ul>
+        <li>Issue and verify passenger tickets.</li>
+        <li>Register and track shipments.</li>
+        <li>Identify senders and recipients.</li>
+        <li>Verify recorded payments and business transactions.</li>
+        <li>Manage professional users and access permissions.</li>
+        <li>Provide offline functionality.</li>
+        <li>Synchronize information across devices.</li>
+        <li>Prevent fraud and unauthorized use.</li>
+        <li>Maintain and secure the service.</li>
+        <li>Comply with applicable legal obligations.</li>
+      </ul>
+
+      <h3>4. Professional Access Codes</h3>
+
+      <p>
+        Hadua uses an access system managed by an organization's
+        administrator.
+      </p>
+
+      <p>
+        Users are not necessarily required to create their own
+        personal accounts. Access codes are generated and
+        distributed by authorized administrators.
+      </p>
+
+      <p>
+        Administrators may modify or revoke access permissions.
+      </p>
+
+      <h3>5. Offline Functionality and Local Storage</h3>
+
+      <p>
+        To ensure operational continuity, Hadua may store
+        certain information directly on the device.
+      </p>
+
+      <p>
+        This information may include tickets, receipts, shipments,
+        technical identifiers and data required for QR code
+        verification.
+      </p>
+
+      <p>
+        When an Internet connection becomes available,
+        pending information may be transmitted to our servers
+        for synchronization.
+      </p>
+
+      <p>
+        Information stored locally may remain on the device
+        after logout or access deactivation. Appropriate
+        logout, local data clearing and synchronization
+        procedures should be followed to prevent data loss.
+      </p>
+
+      <h3>6. Information Sharing</h3>
+
+      <p>
+        Information may be accessed by authorized personnel
+        within the relevant organization, according to their
+        roles and permissions.
+      </p>
+
+      <p>
+        Certain information may also be processed by technical
+        service providers required for hosting, storage,
+        maintenance and application operation.
+      </p>
+
+      <p>
+        We do not sell personal information to third parties
+        for commercial or advertising purposes.
+      </p>
+
+      <p>
+        Information may be disclosed when required by law
+        or in response to a legally valid request from
+        a competent authority.
+      </p>
+
+      <h3>7. Data Retention</h3>
+
+      <p>
+        Information is retained for as long as necessary
+        to fulfill the purposes for which it was collected,
+        taking into account applicable legal requirements
+        and the operational needs of the relevant organizations.
+      </p>
+
+      <p>
+        Tickets, shipments, payment records and operational
+        histories may be retained for appropriate periods
+        to support traceability, verification, audits
+        and accounting or regulatory obligations.
+      </p>
+
+      <p>
+        Deactivating an access code does not automatically
+        delete historical operations performed by that user.
+      </p>
+
+      <h3>8. Security</h3>
+
+      <p>
+        We implement reasonable technical and organizational
+        measures to protect information against unauthorized
+        access, loss, alteration or disclosure.
+      </p>
+
+      <p>
+        Such measures may include access controls, secure
+        communications, protection of stored information
+        and operational monitoring.
+      </p>
+
+      <p>
+        However, no information system can guarantee
+        absolute security.
+      </p>
+
+      <h3>9. Your Privacy Rights</h3>
+
+      <p>
+        Depending on applicable law, individuals may have
+        the right to:
+      </p>
+
+      <ul>
+        <li>Request access to their personal information.</li>
+        <li>Request correction of inaccurate information.</li>
+        <li>Request deletion where legally permitted.</li>
+        <li>Request restriction of certain processing activities.</li>
+        <li>Object to certain processing activities where permitted by law.</li>
+        <li>Obtain information about how their data is used.</li>
+      </ul>
+
+      <h3>10. Data Deletion and Access Revocation</h3>
+
+      <p>
+        Since access to Hadua is assigned by an organization,
+        users may not have an independent account creation
+        or account deletion feature.
+      </p>
+
+      <p>
+        To deactivate or revoke professional access,
+        users should contact their organization's administrator.
+      </p>
+
+      <p>
+        To request access to, correction of or deletion
+        of personal information, individuals may contact us:
+      </p>
+
+      <div class="notice">
+        <p>
+          <strong>Personal Data Request</strong><br><br>
+          Email:
+          <a href="mailto:contact.hadua@gmail.com">
+            contact.hadua@gmail.com
+          </a><br><br>
+          Please describe your request and provide the information
+          reasonably necessary to identify you and locate
+          the relevant records.
+        </p>
+      </div>
+
+      <p>
+        Certain information may need to be retained to comply
+        with legal, accounting, regulatory or contractual
+        obligations, or to establish, exercise or defend
+        legal claims.
+      </p>
+
+      <p>
+        Where such retention is required, the relevant
+        information will not be deleted before the applicable
+        retention period expires.
+      </p>
+
+      <h3>11. Children's Privacy</h3>
+
+      <p>
+        Hadua is intended for professional and operational use
+        by maritime transport companies and their personnel.
+        It is not specifically designed as a service for children.
+      </p>
+
+      <h3>12. Changes to This Policy</h3>
+
+      <p>
+        We may update this Privacy Policy to reflect changes
+        in the application, its features or applicable legal
+        requirements.
+      </p>
+
+      <p>
+        The latest revision date will be displayed
+        at the top of this page.
+      </p>
+
+      <h3>13. Contact</h3>
+
+      <p>
+        For questions concerning privacy and personal
+        information protection, contact:
+      </p>
+
+      <p>
+        <strong>Hadua Team</strong><br>
+        Email:
+        <a href="mailto:contact.hadua@gmail.com">
+          contact.hadua@gmail.com
+        </a><br>
+        Address: Ave. Evariste Baganda N14
+      </p>
+
+    </section>
+
+  </div>
+
+</main>
+
+<footer>
+  <p>
+    © 2026 Hadua Team. Tous droits réservés.
+  </p>
+
+  <p id="footerText">
+    Conditions d'utilisation et politique de confidentialité.
+  </p>
+
+  <p>
+    <a href="mailto:contact.hadua@gmail.com">
+      contact.hadua@gmail.com
+    </a>
+  </p>
+</footer>
+
+<script>
+
+const languageButtons = document.querySelectorAll('[data-lang]');
+
+const frenchSection = document.getElementById('fr');
+const englishSection = document.getElementById('en');
+
+function setLanguage(language) {
+
+  const isFrench = language === 'fr';
+
+  frenchSection.hidden = !isFrench;
+  englishSection.hidden = isFrench;
+
+  languageButtons.forEach(button => {
+    button.classList.toggle(
+      'active',
+      button.dataset.lang === language
+    );
+  });
+
+  document.documentElement.lang = language;
+
+  document.getElementById('pageTitle').textContent =
+    isFrench ? 'Informations légales' : 'Legal Information';
+
+  document.getElementById('pageSubtitle').textContent =
+    isFrench
+      ? "Conditions d'utilisation et politique de confidentialité"
+      : 'Terms of Use and Privacy Policy';
+
+  document.getElementById('footerText').textContent =
+    isFrench
+      ? "Conditions d'utilisation et politique de confidentialité."
+      : 'Terms of Use and Privacy Policy.';
+
+  showDocument(isFrench ? 'fr-terms' : 'en-terms');
+}
+
+function showDocument(id) {
+
+  const language = id.startsWith('fr') ? 'fr' : 'en';
+
+  document.querySelectorAll(
+    '#fr .content, #en .content'
+  ).forEach(section => {
+    section.hidden = section.id !== id;
+  });
+
+  const nav = document.querySelector(
+    language === 'fr'
+      ? '#fr .document-navigation'
+      : '#en .document-navigation'
+  );
+
+  nav.querySelectorAll('button').forEach(button => {
+    button.classList.toggle(
+      'active',
+      button.dataset.doc === id
+    );
+  });
+}
+
+languageButtons.forEach(button => {
+  button.addEventListener('click', () => {
+    setLanguage(button.dataset.lang);
+  });
+});
+
+document.querySelectorAll('[data-doc]').forEach(button => {
+  button.addEventListener('click', () => {
+    showDocument(button.dataset.doc);
+  });
+});
+
+setLanguage('fr');
+
+</script>
+
+</body>
+</html>
